@@ -9,7 +9,7 @@ rather than a sales pitch.
 import os
 
 FORMULA = "Formula: {company} {artifact} still {visible friction}?"
-EXAMPLE = "Example: Acme checkout still asks for the address twice?"
+EXAMPLE = "Example: Acme checkout still empties the cart at payment?"
 
 
 def entry_text():
